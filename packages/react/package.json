@@ -23,7 +23,7 @@
   },
   "scripts": {
     "clean": "rimraf dist",
-    "build": "npm run clean && npx tsup",
+    "build": "node init && npm run clean && npx tsup",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "lint": "node ../../node_modules/eslint/bin/eslint.js src/**/*.ts"
   },

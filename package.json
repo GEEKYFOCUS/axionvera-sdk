@@ -25,15 +25,15 @@
   ],
   "scripts": {
     "clean": "npm run clean --workspaces",
-    "build": "npm run build --workspaces",
+    "build": "node init && npm run build --workspaces",
     "typecheck": "npm run typecheck --workspaces",
     "lint": "npm run lint --workspaces",
     "test": "jest",
     "docs": "typedoc",
-    "start": "npm run build --workspaces",
+    "start": "node init && npm run build --workspaces",
     "size": "size-limit",
     "release:dry-run": "semantic-release --dry-run",
-    "dev": "npm run build --workspaces -- --watch"
+    "dev": "node init && npm run build --workspaces -- --watch"
   },
   "devDependencies": {
     "@semantic-release/changelog": "^6.0.3",
